@@ -1,12 +1,12 @@
 ## DeepMimic Imitation Learning Example
 
-This example demonstrates training a PPO agent with a DeepMimic reward on the Unitree H1 robot to mimic a dataset of 
-human walking in different directions.
+This example demonstrates training a PPO agent on the Unitree H1 robot using a DeepMimic‑style reward
+to imitate a dataset of human walking trajectories in various directions.
 
-This example will use the `GoalTrajMimic` as a goal vector including positions, orientations, and velocities of the 
-site positions and joint positions and velocities to match from the expert dataset. The defined reward function in 
-the configuration is`MimicReward`, which corresponds to a DeepMimic style reward. The trained agent 
-can walk in various directions and rotate around its z-axis at the end of training.
+The example leverages the `GoalTrajMimic` goal vector, which encodes target positions, orientations, and velocities
+of both site and joint states from the expert dataset. The reward function defined in the configuration, `MimicReward`,
+implements DeepMimic‑style reward. By the end of training, the agent can walk in multiple directions and rotate 
+around its z‑axis.
 
 ---
 
